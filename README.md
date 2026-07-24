@@ -2,7 +2,7 @@
 
 An enterprise-grade, serverless multi-agent autonomous software development factory deployed on Google Cloud Platform (GCP). The system securely translates natural language software development and operational instructions into validated, tested, and peer-reviewed code patches.
 
-To keep this complex architecture organized and intuitive, the specialized services are named after characters from the **Teenage Mutant Ninja Turtles**—mapping each agent’s operational role directly to their canonical skills.
+To keep this complex architecture organized and intuitive, the specialized services are named after characters from the **Teenage Mutant Ninja Turtles** mapping each agent’s operational role directly to their canonical skills.
 
 ---
 
