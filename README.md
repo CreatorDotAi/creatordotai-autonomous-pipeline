@@ -1,4 +1,4 @@
-# 🦾 CreatorDotAi: Multi-Agent Autonomous Software Factory
+# CreatorDotAi: Multi-Agent Autonomous Software Factory
 
 An enterprise-grade, serverless multi-agent autonomous software development factory deployed on Google Cloud Platform (GCP). The system securely translates natural language software development and operational instructions into validated, tested, and peer-reviewed code patches.
 
@@ -6,7 +6,7 @@ To keep this complex architecture organized and intuitive, the specialized servi
 
 ---
 
-## 🗺️ System Architecture
+## System Architecture
 
 This sequence diagram illustrates the complete asynchronous flow of data, from user instruction submission to TDD compilation, automated SRE error interception, and FinOps budget safeguarding.
 
